@@ -1,8 +1,8 @@
 #!/usr/bin/env bash
 #
-# Changes 2026-11-27
+# Changes 2026-12-07
 #
-# - Updated to Android Studio `2026.2.2.11` (Rabbit 2 Patch 3, platform 262.10968.63), IntelliJ donor `2026.2.3`
+# - Updated to Android Studio `2026.2.3.6` (Rabbit 3, platform 262.10968.63), IntelliJ donor `2026.2.3`
 #   (exact platform build match), CLion `2026.2.3`, and Android NDK `r30` final (`30.0.16248370`).
 # - Replaced the trimmed IntelliJ runtime with the full ARM64 JetBrains Runtime SDK of the same build Android Studio
 #   bundles (`25.0.4.1+b635.79`). The IDEA runtime lacks `jdk.jlink`, `jdk.jartool` and `jdk.jdeps`, which broke AGP's
@@ -66,7 +66,7 @@ done
 INSTALL_DIR="${INSTALL_DIR:-$HOME/.local/share}" AS_ROOT_DIR="${AS_ROOT_DIR:-${INSTALL_DIR}/android-studio}"
 SDK_ROOT_DIR="${ANDROID_SDK_ROOT:-$HOME/Android/Sdk}" NDK_DIR="${NDK_DIR:-${SDK_ROOT_DIR}/ndk}" CACHE_DIR="${CACHE_DIR:-${XDG_CACHE_HOME:-$HOME/.cache}/androidstudio-installer}"
 LAYOUTLIB_SOURCE_DIR="${LAYOUTLIB_SOURCE_DIR:-${SCRIPT_DIR}/lib}"
-AS_VERSION="2026.2.2.11" AS_ARCHIVE="android-studio-rabbit2-patch3-linux.tar.gz" AS_URL="https://redirector.gvt1.com/edgedl/android/studio/ide-zips/${AS_VERSION}/${AS_ARCHIVE}" AS_SHA256="1c7ccf6dbb0ac6376e3b15e536096f1878621b4b5586d81e22510cd835f1438d"
+AS_VERSION="2026.2.3.6" AS_ARCHIVE="android-studio-rabbit3-linux.tar.gz" AS_URL="https://redirector.gvt1.com/edgedl/android/studio/ide-zips/${AS_VERSION}/${AS_ARCHIVE}" AS_SHA256="bf835cefceb7caaa38666d89b67b6b2502cd75e33f0d7e1c39a33b5f349f0889"
 IDEA_VERSION="2026.2.3" IDEA_ARCHIVE="idea-${IDEA_VERSION}-aarch64.tar.gz" IDEA_URL="https://download.jetbrains.com/idea/${IDEA_ARCHIVE}" IDEA_SHA256="873286dd6406971a2311827edd66c56060c345582a4a6b1774e3925183b02ec5"
 CLION_VERSION="2026.2.3" CLION_ARCHIVE="CLion-${CLION_VERSION}-aarch64.tar.gz" CLION_URL="https://download.jetbrains.com/cpp/${CLION_ARCHIVE}" CLION_SHA256="97db7e50101b63c64f81f8dcf80b14c4ace42cba697a6b091d9bb2237e22ceb0"
 # Full JBR SDK (includes jlink/jmod/jar/jdeps and jmods) matching the runtime build Android Studio bundles for x86_64.
